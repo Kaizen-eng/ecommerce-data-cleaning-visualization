@@ -1,0 +1,80 @@
+{
+  "raw_shape": {
+    "rows": 2540,
+    "columns": 16
+  },
+  "raw_missing_by_column": {
+    "order_id": 0,
+    "order_date": 24,
+    "customer_id": 0,
+    "customer_segment": 87,
+    "region": 146,
+    "category": 0,
+    "sub_category": 0,
+    "payment_method": 75,
+    "quantity": 53,
+    "unit_price": 62,
+    "unit_cost": 0,
+    "discount_pct": 140,
+    "shipping_cost": 114,
+    "delivery_days": 100,
+    "customer_rating": 360,
+    "order_status": 0
+  },
+  "raw_duplicates": {
+    "exact_duplicate_rows": 65,
+    "duplicate_order_ids": 90
+  },
+  "cleaning_actions": {
+    "categorical_values_standardized": {
+      "region": 273,
+      "customer_segment": 216,
+      "category": 271,
+      "order_status": 251,
+      "payment_method": 226
+    },
+    "currency_price_strings_parsed": 400,
+    "exact_duplicates_removed": 70,
+    "partial_order_id_duplicates_removed": 20,
+    "unparseable_dates_detected": 2,
+    "rows_dropped_missing_or_invalid_date": 25
+  },
+  "outliers_handled": {
+    "discount_whole_pct_converted": 53,
+    "discount_invalid_values_nullified": 7,
+    "unit_price_negative_nullified": 9,
+    "unit_price_iqr_outliers_nullified": 20,
+    "quantity_non_positive_nullified": 23,
+    "quantity_extreme_outliers_nullified": 18,
+    "shipping_cost_outliers_nullified": 14,
+    "delivery_days_non_positive_nullified": 12,
+    "delivery_days_extreme_outliers_nullified": 17,
+    "customer_rating_out_of_range_nullified": 12
+  },
+  "cleaned_shape": {
+    "rows": 2425,
+    "columns": 33
+  },
+  "cleaned_missing_by_column": {
+    "customer_rating": 336
+  },
+  "raw_total_missing_cells": 1161,
+  "cleaned_total_missing_cells": 336,
+  "note_on_remaining_missing": "Remaining NaNs exist exclusively in customer_rating (~13.5% unrated orders), intentionally preserved with an `is_rated` indicator to prevent artificial rating bias.",
+  "executive_kpis": {
+    "total_orders": 2425,
+    "completed_orders": 2202,
+    "unique_customers": 512,
+    "realized_revenue": 984369.08,
+    "realized_profit": 202577.1,
+    "overall_profit_margin_pct": 20.58,
+    "average_order_value": 447.03,
+    "return_rate_pct": 6.14,
+    "cancellation_rate_pct": 3.05,
+    "avg_customer_rating": 4.13,
+    "avg_delivery_days": 5.41,
+    "revenue_2024": 460688.18,
+    "revenue_2025": 523680.9,
+    "yoy_revenue_growth_pct": 13.67
+  }
+}
